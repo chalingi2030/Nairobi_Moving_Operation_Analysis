@@ -79,4 +79,5 @@ Python, pandas, NumPy, Plotly, Matplotlib, Seaborn, Jupyter.
 
 **Mandela Chalingi Lotilo**
 Data and M&E professional, Kakuma, Kenya
-LinkedIn: `<add link>` · Email: `chalingimandela@gmail.com`
+LinkedIn: `https://www.linkedin.com/in/mandela-chalingi/`  
+Email: `chalingimandela@gmail.com`
